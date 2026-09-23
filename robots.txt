@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--gtvw4d3yz.org/sitemap.xml
